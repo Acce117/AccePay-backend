@@ -1,0 +1,25 @@
+[
+  {
+    "name": "admin",
+    "descripcion": "",
+    "permissions": [
+      "68b37d37a3e6aba1356a1677",
+      "68b37d37a3e6aba1356a1678",
+      "68b37d37a3e6aba1356a1679",
+      "68b37d37a3e6aba1356a167a",
+      "68b37d37a3e6aba1356a167b",
+      "68b37d37a3e6aba1356a167d",
+      "68b37d37a3e6aba1356a167e",
+      "68b37d37a3e6aba1356a167f"
+    ]
+  },
+  {
+    "name": "standard_user",
+    "descripcion": "",
+    "permissions": [
+      "68b37d37a3e6aba1356a167d",
+      "68b37d37a3e6aba1356a167e",
+      "68b37d37a3e6aba1356a167c"
+    ]
+  }
+]

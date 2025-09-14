@@ -1,0 +1,100 @@
+[{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a1677"
+  },
+  "code": "users_getAll",
+  "module": "users",
+  "controller": "users",
+  "action": "getAll",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a1678"
+  },
+  "code": "users_getById",
+  "module": "users",
+  "controller": "users",
+  "action": "getById",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a1679"
+  },
+  "code": "users_create",
+  "module": "users",
+  "controller": "users",
+  "action": "create",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a167a"
+  },
+  "code": "users_update",
+  "module": "users",
+  "controller": "users",
+  "action": "update",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a167b"
+  },
+  "code": "users_delete",
+  "module": "users",
+  "controller": "users",
+  "action": "delete",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a167c"
+  },
+  "code": "pay_requests_getAll",
+  "module": "pay_requests",
+  "controller": "pay_requests",
+  "action": "getAll",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a167d"
+  },
+  "code": "pay_requests_getById",
+  "module": "pay_requests",
+  "controller": "pay_requests",
+  "action": "getById",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a167e"
+  },
+  "code": "pay_requests_create",
+  "module": "pay_requests",
+  "controller": "pay_requests",
+  "action": "create",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a167f"
+  },
+  "code": "pay_requests_update",
+  "module": "pay_requests",
+  "controller": "pay_requests",
+  "action": "update",
+  "enabled": 1
+},
+{
+  "_id": {
+    "$oid": "68b37d37a3e6aba1356a1680"
+  },
+  "code": "pay_requests_delete",
+  "module": "pay_requests",
+  "controller": "pay_requests",
+  "action": "delete",
+  "enabled": 1
+}]
